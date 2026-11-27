@@ -1,0 +1,230 @@
+{
+  "started_at": "2026-11-27T17:59:33.611941+01:00",
+  "csv": "/Users/mijiang/Documents/macro-data-for-passive-investing/macro_data.csv",
+  "date": "2026-11-27",
+  "dry_run": false,
+  "strict": false,
+  "appended": true,
+  "original_sources": {
+    "U.S.": "https://www.ishares.com/ch/individual/en/products/251900/ishares-sp-500-ucits-etf-inc-fund",
+    "exUS-dev": "https://www.ishares.com/us/products/286762/ishares-core-msci-international-developed-markets-etf#/",
+    "EM": "https://www.ishares.com/us/products/239637/ishares-msci-emerging-markets-etf",
+    "Europe-dev": "https://www.ishares.com/ch/individual/en/products/251860/ishares-msci-europe-ucits-etf-inc-fund",
+    "Swiss Stocks": "https://www.ishares.com/ch/professionals/en/products",
+    "China": "https://www.ishares.com/us/products/239619/ishares-msci-china-etf",
+    "EFFR": "https://www.newyorkfed.org/markets/reference-rates/effr",
+    "SOFR": "https://www.newyorkfed.org/markets/reference-rates/sofr",
+    "10y-US": "https://fred.stlouisfed.org/series/DGS10",
+    "30y-US": "https://fred.stlouisfed.org/series/DGS30",
+    "Baa premium": "https://fred.stlouisfed.org/series/BAA10Y",
+    "10y-China": "https://www.wsj.com/market-data/quotes/bond/BX/AMBMKRM-10Y",
+    "10y-Germany": "https://www.marketwatch.com/investing/bond/tmbmkde-10y?countrycode=bx",
+    "10y-France": "https://www.marketwatch.com/investing/bond/tmbmkfr-10y?countrycode=bx",
+    "10y-Italy": "https://www.marketwatch.com/investing/bond/tmbmkit-10y?countrycode=bx",
+    "10y-Japan": null,
+    "SHIBOR-overnight": "https://data.eastmoney.com/shibor/default.html",
+    "10y-swiss": "https://www.snb.ch/en/the-snb/mandates-goals/statistics/statistics-pub/current_interest_exchange_rates#t00",
+    "SARON-overnight": "https://www.snb.ch/en/the-snb/mandates-goals/statistics/statistics-pub/current_interest_exchange_rates#t00",
+    "USD/CNY": "https://wise.com/gb/currency-converter/usd-to-cny-rate",
+    "CHF/USD": "https://wise.com/gb/currency-converter/chf-to-usd-rate",
+    "USD index": "https://www.marketwatch.com/investing/index/dxy",
+    "WTI($/barrel)": "https://www.marketwatch.com/investing/future/cl.1",
+    "HRC($/20short tons )": "https://www.marketwatch.com/investing/future/hrn00?utm_source=chatgpt.com",
+    "gold($/toz)": "https://goldprice.org/de/live-gold-price.html",
+    "silver($/toz)": "https://www.marketwatch.com/investing/future/SI.1?mod=MW_story_quote",
+    "copper($/metric tonne)": "https://www.lme.com/en/metals/non-ferrous/lme-copper#Summary",
+    "Natural Gas($/MMBtu)": "https://www.marketwatch.com/investing/future/ng.1",
+    "wheat(¢/bu)": "https://www.marketwatch.com/investing/future/w.1",
+    "BTC($)": "https://www.kraken.com/prices/bitcoin"
+  },
+  "observations": {
+    "EM": {
+      "value": "17.16",
+      "as_of": "2026-11-25",
+      "source_url": "https://www.ishares.com/us/products/239637/ishares-msci-emerging-markets-etf",
+      "note": "Provider-reported ETF P/E"
+    },
+    "exUS-dev": {
+      "value": "18.23",
+      "as_of": "2026-11-25",
+      "source_url": "https://www.ishares.com/us/products/286762/ishares-core-msci-international-developed-markets-etf",
+      "note": "Provider-reported ETF P/E"
+    },
+    "China": {
+      "value": "12.08",
+      "as_of": "2026-11-25",
+      "source_url": "https://www.ishares.com/us/products/239619/ishares-msci-china-etf",
+      "note": "Provider-reported ETF P/E"
+    },
+    "SOFR": {
+      "value": "3.95",
+      "as_of": "2026-11-25",
+      "source_url": "https://markets.newyorkfed.org/api/rates/all/latest.json",
+      "note": "Percentage points; original page: https://www.newyorkfed.org/markets/reference-rates/sofr"
+    },
+    "EFFR": {
+      "value": "3.88",
+      "as_of": "2026-11-25",
+      "source_url": "https://markets.newyorkfed.org/api/rates/all/latest.json",
+      "note": "Percentage points; original page: https://www.newyorkfed.org/markets/reference-rates/effr"
+    },
+    "Baa premium": {
+      "value": "1.61",
+      "as_of": "2026-11-24",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAA10Y",
+      "note": "Percentage points; original page: https://fred.stlouisfed.org/series/BAA10Y"
+    },
+    "30y-US": {
+      "value": "5.30",
+      "as_of": "2026-11-24",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS30",
+      "note": "Percentage points; original page: https://fred.stlouisfed.org/series/DGS30"
+    },
+    "10y-US": {
+      "value": "4.91",
+      "as_of": "2026-11-24",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
+      "note": "Percentage points; original page: https://fred.stlouisfed.org/series/DGS10"
+    },
+    "Swiss Stocks": {
+      "value": "23.54",
+      "as_of": "2026-11-26",
+      "source_url": "https://www.ishares.com/ch/professionals/en/products/264107/ishares-spi-ch-fund",
+      "note": "Provider-reported ETF P/E"
+    },
+    "10y-swiss": {
+      "value": "0.589",
+      "as_of": "2026-11-27",
+      "source_url": "https://www.snb.ch/en/the-snb/mandates-goals/statistics/statistics-pub/current_interest_exchange_rates#t00",
+      "note": "Percentage points; original page: https://www.snb.ch/en/the-snb/mandates-goals/statistics/statistics-pub/current_interest_exchange_rates#t00"
+    },
+    "SARON-overnight": {
+      "value": "-0.04",
+      "as_of": "2026-11-26",
+      "source_url": "https://www.snb.ch/en/the-snb/mandates-goals/statistics/statistics-pub/current_interest_exchange_rates#t00",
+      "note": "Percentage points; original page: https://www.snb.ch/en/the-snb/mandates-goals/statistics/statistics-pub/current_interest_exchange_rates#t00"
+    },
+    "USD/CNY": {
+      "value": "6.65495",
+      "as_of": "2026-11-27T16:58:57+00:00",
+      "source_url": "https://wise.com/gb/currency-converter/usd-to-cny-rate",
+      "note": "Mid-market CNY per 1 USD; provider timestamp"
+    },
+    "BTC($)": {
+      "value": "59908.80000",
+      "as_of": "2026-11-27T16:59:34.754703+00:00",
+      "source_url": "https://api.kraken.com/0/public/Trades?pair=XBTUSD&count=1",
+      "note": "Latest executed BTC/USD trade on Kraken"
+    },
+    "CHF/USD": {
+      "value": "1.19696",
+      "as_of": "2026-11-27T16:58:00+00:00",
+      "source_url": "https://wise.com/gb/currency-converter/chf-to-usd-rate",
+      "note": "Mid-market USD per 1 CHF; provider timestamp"
+    },
+    "U.S.": {
+      "value": "26.92",
+      "as_of": "2026-11-26",
+      "source_url": "https://www.ishares.com/ch/individual/en/products/251900/ishares-sp-500-ucits-etf-inc-fund",
+      "note": "Provider-reported ETF P/E"
+    },
+    "Europe-dev": {
+      "value": "18.41",
+      "as_of": "2026-11-26",
+      "source_url": "https://www.ishares.com/ch/individual/en/products/251860/ishares-msci-europe-ucits-etf-inc-fund",
+      "note": "Provider-reported ETF P/E"
+    },
+    "copper($/metric tonne)": {
+      "value": "11965.00",
+      "as_of": "2026-11-26",
+      "source_url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash",
+      "note": "LME cash settlement via Westmetall, USD/tonne; 25 tonnes is lot size"
+    },
+    "gold($/toz)": {
+      "value": "3635.600098",
+      "as_of": "2026-11-27T16:59:20Z",
+      "source_url": "https://api.gold-api.com/price/XAU",
+      "note": "Fallback gold spot USD/troy ounce; GoldPrice unavailable: Client error '403 Forbidden' for url 'https://data-asg.goldprice.org/dbXRates/USD'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "10y-Germany": {
+      "value": "3.2685",
+      "as_of": "2026-11-27T16:40:00+00:00",
+      "source_url": "https://tradingeconomics.com/germany/government-bond-yield",
+      "note": "Trading Economics OTC 10-year government benchmark yield, percent; quote provider may differ from MarketWatch/WSJ. As-of is the page/chart snapshot timestamp."
+    },
+    "10y-France": {
+      "value": "4.7050",
+      "as_of": "2026-11-27T16:40:00+00:00",
+      "source_url": "https://tradingeconomics.com/france/government-bond-yield",
+      "note": "Trading Economics OTC 10-year government benchmark yield, percent; quote provider may differ from MarketWatch/WSJ. As-of is the page/chart snapshot timestamp."
+    },
+    "10y-Japan": {
+      "value": "2.6530",
+      "as_of": "2026-11-27T16:30:00+00:00",
+      "source_url": "https://tradingeconomics.com/japan/government-bond-yield",
+      "note": "Trading Economics OTC 10-year government benchmark yield, percent; quote provider may differ from MarketWatch/WSJ. As-of is the page/chart snapshot timestamp."
+    },
+    "USD index": {
+      "value": "103.988",
+      "as_of": "2026-11-27T16:51:00+00:00",
+      "source_url": "https://tradingeconomics.com/united-states/currency",
+      "note": "Trading Economics DXY dollar index (six-currency basket), not dollar index futures. As-of is the page/chart snapshot timestamp."
+    },
+    "10y-Italy": {
+      "value": "4.3200",
+      "as_of": "2026-11-27T16:30:00+00:00",
+      "source_url": "https://tradingeconomics.com/italy/government-bond-yield",
+      "note": "Trading Economics OTC 10-year government benchmark yield, percent; quote provider may differ from MarketWatch/WSJ. As-of is the page/chart snapshot timestamp."
+    },
+    "10y-China": {
+      "value": "1.6056",
+      "as_of": "2026-11-27T16:30:00+00:00",
+      "source_url": "https://tradingeconomics.com/china/government-bond-yield",
+      "note": "Trading Economics OTC 10-year government benchmark yield, percent; quote provider may differ from MarketWatch/WSJ. As-of is the page/chart snapshot timestamp."
+    },
+    "SHIBOR-overnight": {
+      "value": "1.28",
+      "as_of": "2026-11-27",
+      "source_url": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_IMP_INTRESTRATEN&columns=REPORT_DATE%2CREPORT_PERIOD%2CIR_RATE%2CINDICATOR_ID%2CLATEST_RECORD%2CMARKET_CODE%2CCURRENCY_CODE&filter=%28LATEST_RECORD%3D1%29%28MARKET_CODE%3D%22001%22%29&pageNumber=1&pageSize=100&sortTypes=1&sortColumns=INDICATOR_ID&source=WEB&client=WEB",
+      "note": "Percentage points; original page: https://data.eastmoney.com/shibor/default.html"
+    },
+    "HRC($/20short tons )": {
+      "value": "1407",
+      "as_of": "2026-11-26T13:23:40.665171+00:00",
+      "source_url": "https://www.tradingview.com/symbols/COMEX-HRC1!/",
+      "note": "TradingView HRC1! front contract HRCZ2026; latest supplied daily-bar price and data-update time. USD per short ton; 20 short tons is contract size, not price unit. Provider continuous-contract roll timing may differ."
+    },
+    "wheat(¢/bu)": {
+      "value": "567.75",
+      "as_of": "2026-11-27T16:47:00+00:00",
+      "source_url": "https://markets.ft.com/data/commodities/tearsheet/summary?c=Wheat",
+      "note": "FT/LSEG Wc1:CBT front-month futures; displayed prices are rounded to two decimals. Data delayed at least 10 minutes, as of Nov 27 2026 16:47 GMT."
+    },
+    "Natural Gas($/MMBtu)": {
+      "value": "3.51",
+      "as_of": "2026-11-27T16:49:00+00:00",
+      "source_url": "https://markets.ft.com/data/commodities/tearsheet/summary?c=Natural+Gas",
+      "note": "FT/LSEG US@NG.1:NYM front-month futures; displayed prices are rounded to two decimals. Data delayed at least 15 minutes, as of Nov 27 2026 16:49 GMT."
+    },
+    "WTI($/barrel)": {
+      "value": "83.00",
+      "as_of": "2026-11-27T16:49:00+00:00",
+      "source_url": "https://markets.ft.com/data/commodities/tearsheet/summary?c=WTI+Crude+Oil",
+      "note": "FT/LSEG CL.1:NYM front-month futures; displayed prices are rounded to two decimals. Data delayed at least 10 minutes, as of Nov 27 2026 16:49 GMT."
+    },
+    "silver($/toz)": {
+      "value": "43.23",
+      "as_of": "2026-11-27T16:45:00+00:00",
+      "source_url": "https://markets.ft.com/data/commodities/tearsheet/summary?c=Silver+5000oz",
+      "note": "FT/LSEG US@SI.1:CMX front-month futures; displayed prices are rounded to two decimals. Data delayed at least 15 minutes, as of Nov 27 2026 16:45 GMT."
+    },
+    "gold-silver-ratio": {
+      "value": "84.09900759",
+      "as_of": "2026-11-27",
+      "source_url": "https://api.gold-api.com/price/XAU ; https://markets.ft.com/data/commodities/tearsheet/summary?c=Silver+5000oz",
+      "note": "Gold spot / front-month silver futures, matching the existing CSV convention"
+    }
+  },
+  "errors": {},
+  "backup": "/Users/mijiang/Documents/macro-data-for-passive-investing/.observations/backups/macro_data-20261127T175933611941+0100.csv"
+}
